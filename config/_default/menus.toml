@@ -1,0 +1,34 @@
+[[main]]
+name = "About"
+pageRef = "/about/"
+weight = 10
+
+[[main]]
+name = "Research"
+pageRef = "/research/"
+weight = 20
+
+[[main]]
+name = "Publications"
+pageRef = "/publications/"
+weight = 30
+
+[[main]]
+name = "Teaching"
+pageRef = "/teaching/"
+weight = 40
+
+[[main]]
+name = "Projects"
+pageRef = "/projects/"
+weight = 50
+
+[[main]]
+name = "CV"
+pageRef = "/cv/"
+weight = 60
+
+[[main]]
+name = "Contact"
+pageRef = "/contact/"
+weight = 70
